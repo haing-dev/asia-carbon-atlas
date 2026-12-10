@@ -1,14 +1,14 @@
 {
-  "last_commit_at": "2026-12-09T14:18:08+00:00",
+  "last_commit_at": "2026-12-10T16:24:17+00:00",
   "sources": {
     "a6pipeline": {
       "error": null,
       "last_changed": "2026-11-06T08:56:46+00:00",
-      "last_checked": "2026-12-04T02:52:37+00:00",
+      "last_checked": "2026-12-10T16:24:17+00:00",
       "rows": 284,
       "signal": {
         "a6p2": "f02a28e2c03c50c6",
-        "pacm": "df1daaaa7c27899c",
+        "pacm": "42420e96e50a788d",
         "rows": {
           "a6p2": 318,
           "pacm": 184
@@ -17,21 +17,21 @@
       "stale": false
     },
     "cdm": {
-      "error": null,
+      "error": "SourceError: CDM pipeline link not found on UNEP-CCC page",
       "last_changed": "2026-10-16T03:27:27+00:00",
-      "last_checked": "2026-12-04T02:52:37+00:00",
+      "last_checked": "2026-12-10T16:24:17+00:00",
       "rows": 4685,
       "signal": {
         "etag": "\"1182fd5-632f6ba395d70\"",
         "last_modified": "Thu, 17 Apr 2025 10:18:47 GMT",
         "url": "https://unepccc.org/wp-content/uploads/2025/04/cdm-pipeline.xlsx"
       },
-      "stale": false
+      "stale": true
     },
     "gcc": {
       "error": null,
       "last_changed": "2026-10-16T03:27:27+00:00",
-      "last_checked": "2026-12-04T02:52:37+00:00",
+      "last_checked": "2026-12-10T16:24:17+00:00",
       "rows": 231,
       "signal": {
         "file": "ApprovedProjects_ProjectsExport.xlsx",
@@ -41,13 +41,13 @@
     },
     "gsreg": {
       "error": null,
-      "last_changed": "2026-12-04T02:52:37+00:00",
-      "last_checked": "2026-12-04T02:52:37+00:00",
-      "rows": 3955,
+      "last_changed": "2026-12-10T16:24:17+00:00",
+      "last_checked": "2026-12-10T16:24:17+00:00",
+      "rows": 3959,
       "signal": {
-        "bucket": 26426,
+        "bucket": 26427,
         "newest": "5837",
-        "total": 4272,
+        "total": 4276,
         "updated": "2026-11-26T14:28:49Z"
       },
       "stale": false
@@ -56,11 +56,11 @@
     "jcm": {
       "error": null,
       "last_changed": "2026-10-30T02:38:28+00:00",
-      "last_checked": "2026-12-04T02:52:37+00:00",
+      "last_checked": "2026-12-10T16:24:17+00:00",
       "rows": 89,
       "signal": {
-        "issues": "W/\"65dfdd1c6b6c9649aa7b097575c1890d\"",
-        "list": "\"c41aee0a7126580cbd0d0d64145f2783\""
+        "issues": "\"1c2e7f3583e4c20706b9d41a348cc649\"",
+        "list": "\"cd28687e1e8d6f9b1d6304c456d75492\""
       },
       "stale": false
     },
@@ -79,11 +79,11 @@
     },
     "puro": {
       "error": null,
-      "last_changed": "2026-12-04T02:52:37+00:00",
-      "last_checked": "2026-12-04T02:52:37+00:00",
+      "last_changed": "2026-12-10T16:24:17+00:00",
+      "last_checked": "2026-12-10T16:24:17+00:00",
       "rows": 118,
       "signal": {
-        "newest_issuance": "02 Dec 2026 1276 Farm Gai Kaisa 159 ",
+        "newest_issuance": "10 Dec 2026 20958 Exomad Green, Riberalta Exomad Industria Maderera S.A. Biochar, 2022 ",
         "projects_hash": "845bf82669c360e0"
       },
       "stale": false
@@ -91,7 +91,7 @@
     "ucr": {
       "error": "SourceError: UCR: no projects found in the grid",
       "last_changed": "2026-10-12T16:24:46+00:00",
-      "last_checked": "2026-12-04T02:52:37+00:00",
+      "last_checked": "2026-12-10T16:24:17+00:00",
       "rows": 314,
       "signal": {
         "grid_hash": "9f1a7b9ea336ebc4",
@@ -102,19 +102,19 @@
     },
     "verradesc": {
       "error": null,
-      "last_changed": "2026-12-09T14:18:08+00:00",
-      "last_checked": "2026-12-09T14:18:08+00:00",
-      "rows": 576,
+      "last_changed": "2026-12-10T16:24:17+00:00",
+      "last_checked": "2026-12-10T16:24:17+00:00",
+      "rows": 696,
       "signal": {
-        "day": "2026-12-09",
-        "missing": 3430
+        "day": "2026-12-10",
+        "missing": 3396
       },
       "stale": false
     },
     "vrod": {
       "error": null,
       "last_changed": "2026-12-04T02:52:37+00:00",
-      "last_checked": "2026-12-04T02:52:37+00:00",
+      "last_checked": "2026-12-10T16:24:17+00:00",
       "rows": 10314,
       "signal": {
         "url": "https://gspp.berkeley.edu/assets/uploads/page/Voluntary-Registry-Offsets-Database--v2026-10.xlsx",
