@@ -1,5 +1,5 @@
 {
-  "last_commit_at": "2026-12-11T17:40:44+00:00",
+  "last_commit_at": "2026-12-12T16:32:14+00:00",
   "sources": {
     "a6pipeline": {
       "error": null,
@@ -102,12 +102,12 @@
     },
     "verradesc": {
       "error": null,
-      "last_changed": "2026-12-11T17:40:44+00:00",
-      "last_checked": "2026-12-11T17:40:44+00:00",
-      "rows": 816,
+      "last_changed": "2026-12-12T16:32:14+00:00",
+      "last_checked": "2026-12-12T16:32:14+00:00",
+      "rows": 936,
       "signal": {
-        "day": "2026-12-11",
-        "missing": 3276
+        "day": "2026-12-12",
+        "missing": 3156
       },
       "stale": false
     },
