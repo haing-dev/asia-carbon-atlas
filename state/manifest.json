@@ -1,14 +1,14 @@
 {
-  "last_commit_at": "2026-12-30T08:59:40+00:00",
+  "last_commit_at": "2026-12-31T08:58:16+00:00",
   "sources": {
     "a6pipeline": {
       "error": null,
       "last_changed": "2026-12-17T08:04:19+00:00",
-      "last_checked": "2026-12-24T08:19:44+00:00",
+      "last_checked": "2026-12-31T08:58:16+00:00",
       "rows": 293,
       "signal": {
         "a6p2": "9cb281cc12fd6ab3",
-        "pacm": "47c28c3e81935a13",
+        "pacm": "5a62e3901a0d502e",
         "rows": {
           "a6p2": 323,
           "pacm": 204
@@ -19,7 +19,7 @@
     "cdm": {
       "error": "SourceError: CDM pipeline link not found on UNEP-CCC page",
       "last_changed": "2026-10-16T03:27:27+00:00",
-      "last_checked": "2026-12-24T08:19:44+00:00",
+      "last_checked": "2026-12-31T08:58:16+00:00",
       "rows": 4685,
       "signal": {
         "etag": "\"1182fd5-632f6ba395d70\"",
@@ -31,7 +31,7 @@
     "gcc": {
       "error": null,
       "last_changed": "2026-10-16T03:27:27+00:00",
-      "last_checked": "2026-12-24T08:19:44+00:00",
+      "last_checked": "2026-12-31T08:58:16+00:00",
       "rows": 231,
       "signal": {
         "file": "ApprovedProjects_ProjectsExport.xlsx",
@@ -42,13 +42,13 @@
     "gsreg": {
       "error": null,
       "last_changed": "2026-12-24T08:19:44+00:00",
-      "last_checked": "2026-12-24T08:19:44+00:00",
+      "last_checked": "2026-12-31T08:58:16+00:00",
       "rows": 3966,
       "signal": {
         "bucket": 26427,
         "newest": "5837",
         "total": 4283,
-        "updated": "2026-12-24T06:20:36Z"
+        "updated": "2026-12-25T11:48:33Z"
       },
       "stale": false
     },
@@ -56,11 +56,11 @@
     "jcm": {
       "error": null,
       "last_changed": "2026-10-30T02:38:28+00:00",
-      "last_checked": "2026-12-24T08:19:44+00:00",
+      "last_checked": "2026-12-31T08:58:16+00:00",
       "rows": 89,
       "signal": {
-        "issues": "\"6a3fa3bfba0e989c93f75d6a6d8a7960\"",
-        "list": "\"271e3ff1b7730baa09c7fb55856d4c7d\""
+        "issues": "W/\"d9dc198d23039f857bc0d524f293f017\"",
+        "list": "W/\"b8b7f984ad9a66c96f3fe50ff117ec17\""
       },
       "stale": false
     },
@@ -79,19 +79,19 @@
     },
     "puro": {
       "error": null,
-      "last_changed": "2026-12-24T08:19:44+00:00",
-      "last_checked": "2026-12-24T08:19:44+00:00",
-      "rows": 119,
+      "last_changed": "2026-12-31T08:58:16+00:00",
+      "last_checked": "2026-12-31T08:58:16+00:00",
+      "rows": 122,
       "signal": {
-        "newest_issuance": "23 Dec 2026 1013 Varaha Corn Seed Facility 3 ",
-        "projects_hash": "d9ad2e9e2defe51e"
+        "newest_issuance": "31 Dec 2026 50 Deep Sky Alpha Deep Sky Corporation CCS+ Carbon Capture and Storage v1.0 1000+ years CCS+CRC view 30 ",
+        "projects_hash": "97aa768eceabff06"
       },
       "stale": false
     },
     "ucr": {
       "error": "SourceError: UCR: no projects found in the grid",
       "last_changed": "2026-10-12T16:24:46+00:00",
-      "last_checked": "2026-12-24T08:19:44+00:00",
+      "last_checked": "2026-12-31T08:58:16+00:00",
       "rows": 314,
       "signal": {
         "grid_hash": "9f1a7b9ea336ebc4",
@@ -103,7 +103,7 @@
     "verradesc": {
       "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
       "last_changed": "2026-12-14T16:53:50+00:00",
-      "last_checked": "2026-12-30T08:59:40+00:00",
+      "last_checked": "2026-12-31T08:58:16+00:00",
       "rows": 1176,
       "signal": {
         "day": "2026-12-14",
@@ -114,7 +114,7 @@
     "vrod": {
       "error": null,
       "last_changed": "2026-12-04T02:52:37+00:00",
-      "last_checked": "2026-12-24T08:19:44+00:00",
+      "last_checked": "2026-12-31T08:58:16+00:00",
       "rows": 10314,
       "signal": {
         "url": "https://gspp.berkeley.edu/assets/uploads/page/Voluntary-Registry-Offsets-Database--v2026-10.xlsx",
